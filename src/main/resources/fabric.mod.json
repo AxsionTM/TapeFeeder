@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "tapefeeder",
+  "version": "${version}",
+  "name": "TapeFeeder",
+  "description": "TapeMouse + Auto Feeder in one mod: automatic sword attacks on a delay and automatic eating when hunger is low. Keeps working while the Minecraft window is unfocused/minimized.",
+  "authors": ["TapeFeeder"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.tapefeeder.TapeFeeder"
+    ]
+  },
+  "mixins": [
+    "tapefeeder.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

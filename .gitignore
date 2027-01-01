@@ -1,0 +1,22 @@
+# Gradle / Loom
+.gradle/
+build/
+run/
+out/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local jars in project root
+/*.jar
+
+# Launcher helper dependencies
+tools/node_modules/

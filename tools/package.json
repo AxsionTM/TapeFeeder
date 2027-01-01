@@ -1,0 +1,9 @@
+{
+  "name": "tapefeeder-launcher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-command launcher for TapeFeeder (Fabric 1.21.11) using the installed TLauncher account/profile.",
+  "dependencies": {
+    "minecraft-launcher-core": "^3.18.2"
+  }
+}

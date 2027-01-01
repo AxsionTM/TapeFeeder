@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "ru.tapefeeder.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPacketListenerMixin",
+    "MinecraftAccessor",
+    "MinecraftMixin",
+    "OptionsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "tapefeeder-refmap.json"
+}
